@@ -101,6 +101,11 @@ ninja.data = [{
           description: "Reconstructing how the RSF carried out a massacre that humanitarian officials believe left around 2,000 people dead.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/sudan-elfasher/";
+            },},{id: "projects-uk-heatwaves-satellite-images-show-how-the-landscape-has-changed",
+          title: 'UK heatwaves: satellite images show how the landscape has changed',
+          description: "BBC Verify&#39;s satellite analysis shows &quot;vegetation stress&quot; across many areas, with potential effects on wildlife and farming.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/uk-heatwave-satellite/";
             },},{id: "projects-the-us-military-build-up-near-venezuela",
           title: 'The US military build-up near Venezuela',
           description: "Mapping where US planes and ships are stationed during the escalating air and naval campaign (updated Dec 2025).",
