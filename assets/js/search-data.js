@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-portfolio",
           title: "portfolio",
-          description: "A selection of my work at BBC Verify — visual investigations and short-form video that combine satellite imagery, geospatial data and open-source techniques",
+          description: "A selection of my work at BBC Verify: investigations that use satellite imagery, AI, geospatial data and open-source techniques, often in combination.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/portfolio/";
