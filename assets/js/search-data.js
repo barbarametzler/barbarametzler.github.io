@@ -106,6 +106,11 @@ ninja.data = [{
           description: "BBC Verify&#39;s satellite analysis shows &quot;vegetation stress&quot; across many areas, with potential effects on wildlife and farming.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/uk-heatwave-satellite/";
+            },},{id: "projects-from-stonehenge-to-the-serpentine-satellite-images-show-impact-of-a-hot-dry-summer",
+          title: 'From Stonehenge to the Serpentine: satellite images show impact of a hot, dry...',
+          description: "From Stonehenge to the Serpentine, the toll of a long, hot summer on parts of the UK can be seen from space.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/uk-summer-satellite/";
             },},{id: "projects-the-us-military-build-up-near-venezuela",
           title: 'The US military build-up near Venezuela',
           description: "Mapping where US planes and ships are stationed during the escalating air and naval campaign (updated Dec 2025).",
