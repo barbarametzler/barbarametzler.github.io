@@ -36,6 +36,11 @@ ninja.data = [{
           description: "A BBC News short-form video on how US sanctions and an effective oil blockade have deepened Cuba&#39;s shortages of fuel, medicine and food.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/cuba-fuel-crisis-reel/";
+            },},{id: "projects-europe-39-s-scorched-landscapes-seen-from-space-after-summer-heatwaves",
+          title: 'Europe&amp;#39;s scorched landscapes seen from space after summer heatwaves',
+          description: "From shrinking glaciers to an exposed shipwreck, satellites capture the impact of extreme heat and drought across Europe.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/europe-heatwave-satellite/";
             },},{id: "projects-mapping-building-demolitions-in-gaza",
           title: 'Mapping building demolitions in Gaza',
           description: "More than 1,500 buildings levelled in Israeli-controlled areas since the ceasefire, mapped from satellite imagery.",
@@ -66,6 +71,11 @@ ninja.data = [{
           description: "Restricted satellite imagery reveals damage to ballistic missile infrastructure, nuclear sites and naval bases.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/iran-nuclear-satellite/";
+            },},{id: "projects-how-a-major-oil-slick-started-washing-up-on-iran-39-s-beaches",
+          title: 'How a major oil slick started washing up on Iran&amp;#39;s beaches',
+          description: "Experts tell BBC Verify that pollution from a ship attacked in the Strait of Hormuz has spread to Iran&#39;s coast, threatening vulnerable wildlife.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/iran-oil-slick/";
             },},{id: "projects-iran-school-and-military-base-struck",
           title: 'Iran school and military base struck',
           description: "Satellite imagery reveals a school and a nearby military base were struck multiple times.",
