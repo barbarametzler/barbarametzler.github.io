@@ -36,6 +36,11 @@ ninja.data = [{
           description: "A BBC News short-form video on how US sanctions and an effective oil blockade have deepened Cuba&#39;s shortages of fuel, medicine and food.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/cuba-fuel-crisis-reel/";
+            },},{id: "projects-was-delhi-pollution-data-during-diwali-misleading",
+          title: 'Was Delhi pollution data during Diwali misleading?',
+          description: "BBC Verify finds significant discrepancies between two Indian government datasets on Delhi&#39;s air pollution during Diwali, indicating official figures may not have captured the full extent of the problem.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/delhi-diwali-pollution/";
             },},{id: "projects-europe-39-s-scorched-landscapes-seen-from-space-after-summer-heatwaves",
           title: 'Europe&amp;#39;s scorched landscapes seen from space after summer heatwaves',
           description: "From shrinking glaciers to an exposed shipwreck, satellites capture the impact of extreme heat and drought across Europe.",
