@@ -31,6 +31,11 @@ ninja.data = [{
           description: "How air strikes on Tehran&#39;s oil facilities caused black rain and what scientists called unprecedented pollution.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/black-rain/";
+            },},{id: "projects-pm-says-no-evidence-of-russia-39-s-39-shadow-fleet-39-in-channel-our-analysis-found-over-100-tankers",
+          title: 'PM says no evidence of Russia&amp;#39;s &amp;#39;shadow fleet&amp;#39; in Channel — our analysis...',
+          description: "More than 100 UK-sanctioned oil tankers linked to Russia have passed through the Channel since Andy Burnham became prime minister in July.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/channel-shadow-fleet/";
             },},{id: "projects-cuba-39-s-fuel-crisis-in-video",
           title: 'Cuba&amp;#39;s fuel crisis, in video',
           description: "A BBC News short-form video on how US sanctions and an effective oil blockade have deepened Cuba&#39;s shortages of fuel, medicine and food.",
@@ -41,6 +46,11 @@ ninja.data = [{
           description: "BBC Verify finds significant discrepancies between two Indian government datasets on Delhi&#39;s air pollution during Diwali, indicating official figures may not have captured the full extent of the problem.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/delhi-diwali-pollution/";
+            },},{id: "projects-eu-force-boards-suspected-russian-39-shadow-fleet-39-ship-in-arabian-sea",
+          title: 'EU force boards suspected Russian &amp;#39;shadow fleet&amp;#39; ship in Arabian Sea',
+          description: "The EU Naval Force says it boarded a tanker in the Arabian Sea suspected of being part of Russia&#39;s &#39;shadow fleet&#39; evading Western oil sanctions.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/eu-shadow-fleet-boarding/";
             },},{id: "projects-europe-39-s-scorched-landscapes-seen-from-space-after-summer-heatwaves",
           title: 'Europe&amp;#39;s scorched landscapes seen from space after summer heatwaves',
           description: "From shrinking glaciers to an exposed shipwreck, satellites capture the impact of extreme heat and drought across Europe.",
