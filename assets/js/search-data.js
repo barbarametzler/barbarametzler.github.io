@@ -31,6 +31,11 @@ ninja.data = [{
           description: "How air strikes on Tehran&#39;s oil facilities caused black rain and what scientists called unprecedented pollution.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/black-rain/";
+            },},{id: "projects-russia-39-s-39-shadow-fleet-39-in-the-channel-in-video",
+          title: 'Russia&amp;#39;s &amp;#39;shadow fleet&amp;#39; in the Channel, in video',
+          description: "A BBC News short-form video on how more than 100 sanctioned Russian-linked tankers have passed through the English Channel since July.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/channel-shadow-fleet-reel/";
             },},{id: "projects-pm-says-no-evidence-of-russia-39-s-39-shadow-fleet-39-in-channel-our-analysis-found-over-100-tankers",
           title: 'PM says no evidence of Russia&amp;#39;s &amp;#39;shadow fleet&amp;#39; in Channel — our analysis...',
           description: "More than 100 UK-sanctioned oil tankers linked to Russia have passed through the Channel since Andy Burnham became prime minister in July.",
