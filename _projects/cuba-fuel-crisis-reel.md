@@ -3,10 +3,9 @@ layout: page
 title: Cuba's fuel crisis, in video
 description: A BBC News short-form video on how US sanctions and an effective oil blockade have deepened Cuba's shortages of fuel, medicine and food.
 img: assets/img/portfolio/cuba-reel.jpg
-importance: 1
+importance: 2
 category: videos
 story_date: Jun 2026
-home_preview: true # featured as the single preview on the homepage
 ---
 
 A short-form video for BBC News explaining how US sanctions and an effective oil blockade
