@@ -126,6 +126,11 @@ ninja.data = [{
           description: "A BBC Verify analysis found 42 sanctioned tankers passed through the English Channel in under two weeks.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/russian-tankers/";
+            },},{id: "projects-serbia-explosion-damage-in-video",
+          title: 'Serbia explosion damage, in video',
+          description: "A BBC News short-form video on how satellite analysis revealed the scale of damage from a deadly explosives-factory blast near Belgrade.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/serbia-blast-reel/";
             },},{id: "projects-the-el-fasher-massacre-in-sudan",
           title: 'The el-Fasher massacre in Sudan',
           description: "Reconstructing how the RSF carried out a massacre that humanitarian officials believe left around 2,000 people dead.",
