@@ -3,10 +3,9 @@ layout: page
 title: "Russia's 'shadow fleet' in the Channel, in video"
 description: A BBC News short-form video on how more than 100 sanctioned Russian-linked tankers have passed through the English Channel since July.
 img: assets/img/portfolio/channel-shadow-fleet-reel.jpg
-importance: 1
+importance: 2
 category: videos
 story_date: Dec 2026
-home_preview: true # featured as the single preview on the homepage
 ---
 
 A short-form video for BBC News. Andy Burnham said there was no evidence of Russia's
